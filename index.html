@@ -29,6 +29,9 @@ canvas.grade-anim{transition:filter .35s ease}
 @media (orientation:portrait){#rotate{display:grid}}
 [hidden]{display:none!important}
 </style>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0b0f1a">
+<link rel="apple-touch-icon" href="icon-192.png">
 </head>
 <body>
 <h1 id="title">APEX CITY GP v9.9</h1>
@@ -429,5 +432,6 @@ if(mode==='race'&&count>0){const meObj=racers.find(r=>r.me);if(meObj){const m=me
 if(dt)fps+=(1/dt-fps)*.05;if(mode==='race'&&frame%30===0)$('pos').title=fps|0;R.render(scene,cam);requestAnimationFrame(loop)}
 go('home');applyGrade();requestAnimationFrame(loop);
 </script>
+<script>if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{})</script>
 </body>
 </html>
